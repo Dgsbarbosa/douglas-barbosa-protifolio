@@ -42,9 +42,12 @@
 }
 
 html, body {
- 
 
-  border: 1px solid rgb(0, 255, 115);
+  height: 100%;
+  margin: 0;
+  
+
+
 }
 
 

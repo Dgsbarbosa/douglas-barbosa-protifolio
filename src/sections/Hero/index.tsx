@@ -1,20 +1,36 @@
-export default function Hero() {
-  return (
-    <section className="min-h-screen flex items-center">
+export default function Hero(){
 
-      <div>
+return(
 
-        <h1 className="text-6xl font-bold">
-          Douglas Barbosa
-        </h1>
+<section
+id="resume"
+className="min-h-screen flex items-center"
+>
 
-        <p className="text-2xl mt-4">
-          Supervisor Operacional &
-          Desenvolvedor Full Stack
-        </p>
 
-      </div>
+<div>
 
-    </section>
-  );
+
+<h1 className="text-5xl font-bold">
+
+Douglas Barbosa
+
+</h1>
+
+
+<p className="mt-4 text-xl">
+
+Supervisor Operacional | Desenvolvedor Full Stack
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+)
+
 }
