@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Suas cores originais */
+  --primary-text-color: #3ab4dd;
+  --second-text-color: rgb(214, 202, 202);
+  --primary-icon-color: #CCCCCC;
+  --primary-background-color: #000000;
+  --second-background-color: #1b1919;
+
+  /* Fontes originais */
+  --text-font: "Poppins", sans-serif;
+  --title-font: "Montserrat", sans-serif;
+
+  /* Padrões do Tailwind v4 */
+  --background: var(--primary-background-color);
+  --foreground: var(--second-text-color);
 }
 
 @theme inline {
+  /* Mapeando suas cores para classes do Tailwind (ex: text-primary-text) */
+  --color-primary-text: var(--primary-text-color);
+  --color-second-text: var(--second-text-color);
+  --color-primary-icon: var(--primary-icon-color);
+  --color-primary-bg: var(--primary-background-color);
+  --color-second-bg: var(--second-background-color);
+
+  /* Mapeando suas fontes (ex: font-poppins e font-montserrat) */
+  --font-poppins: var(--text-font);
+  --font-montserrat: var(--title-font);
+
+  /* Mantendo variáveis do padrão do Tailwind se precisar */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+html, body {
+ 
+
+  border: 1px solid rgb(0, 255, 115);
 }
+
+
